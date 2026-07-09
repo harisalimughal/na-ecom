@@ -40,6 +40,7 @@ const services = [
       "Etsy shop management with listing optimization, brand storytelling, and customer relationship support.",
     iconSrc: "/images/etsy.png",
     iconAlt: "Etsy logo",
+    iconClassName: "h-14 w-auto",
   },
   {
     title: "Shopify Store Management",
@@ -65,6 +66,16 @@ const services = [
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" className="fill-current">
         <path d="M5 19V9h3v10H5Zm5 0V5h3v14h-3Zm5 0v-7h3v7h-3Z" />
+      </svg>
+    ),
+  },
+  {
+    title: "A+ Content & Listing Optimization",
+    description:
+      "We refine storefront copy, visuals, and product detail pages to improve clicks, trust, and conversions.",
+    icon: (
+      <svg width="28" height="28" viewBox="0 0 24 24" className="fill-current">
+        <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v13A1.5 1.5 0 0 1 18.5 20h-13A1.5 1.5 0 0 1 4 18.5v-13Zm3 2v1.5h10V7.5H7Zm0 4v1.5h10V11.5H7Zm0 4v1.5h7V15.5H7Z" />
       </svg>
     ),
   },
@@ -95,7 +106,7 @@ const Features = () => {
                       alt={service.iconAlt}
                       width={50}
                       height={50}
-                      className="h-10 w-auto object-contain"
+                      className={service.iconClassName ?? "h-10 w-auto object-contain"}
                     />
                   ) : (
                     service.icon
