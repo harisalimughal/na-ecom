@@ -16,7 +16,7 @@ import Reviews from "@/components/Testimonials";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Free Next.js Template for Startup and SaaS",
+  title: "NA Ecommerce | Amazon, Walmart, eBay & TikTok Shop Growth",
   description: "This is Home for Startup Nextjs Template",
   // other metadata
 };
