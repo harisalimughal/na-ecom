@@ -10,32 +10,32 @@ const skills = [
   {
     title: "Amazon Management",
     label: "Amazon Management",
-    percent: 97,
+    percent: 100,
   },
   {
     title: "Walmart Management",
     label: "Walmart Management",
-    percent: 92,
+    percent: 100,
   },
   {
     title: "eBay Management",
     label: "eBay Management",
-    percent: 97,
+    percent: 100,
   },
   {
     title: "Shopify Management",
     label: "Shopify Management",
-    percent: 92,
+    percent: 100,
   },
   {
     title: "TikTok Shop Management",
     label: "TikTok Shop Management",
-    percent: 89,
+    percent: 100,
   },
   {
     title: "E-Commerce Management",
     label: "E-commerce Management",
-    percent: 99,
+    percent: 100,
   },
 ];
 

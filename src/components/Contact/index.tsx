@@ -23,7 +23,7 @@ const contactDetails = [
   },
   {
     label: "Working Hours",
-    value: "Mon - Fri, 9:00 AM - 6:00 PM",
+    value: "Mon - Sat, 8:00 PM - 4:00 AM",
   },
 ];
 
