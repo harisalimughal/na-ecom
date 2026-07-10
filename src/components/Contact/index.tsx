@@ -73,8 +73,8 @@ const Contact = () => {
               <div className="bg-primary/5 dark:bg-primary/10 mt-6 rounded-xl p-5">
                 <p className="text-body-color dark:text-body-color-dark text-sm leading-6">
                   We can also help with Amazon, Walmart, eBay, Etsy, TikTok
-                  Shop, account reinstatement, LLC creation, bank account
-                  setup, and product research.
+                  Shop, account reinstatement, LLC creation, bank account setup,
+                  and product research.
                 </p>
               </div>
             </div>

@@ -99,7 +99,9 @@ const Footer = () => {
                     />
                   </svg>
                 </span>
-                <p className="text-center">75A, Commercial Market, Model Town, Multan, Pakistan</p>
+                <p className="text-center">
+                  75A, Commercial Market, Model Town, Multan, Pakistan
+                </p>
               </div>
               <div className="flex flex-col items-center gap-1">
                 <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-white/10 text-white">

@@ -88,10 +88,7 @@ const StatsStrip = () => {
   }, []);
 
   return (
-    <section
-      ref={sectionRef}
-      className="bg-primary py-8 md:py-10"
-    >
+    <section ref={sectionRef} className="bg-primary py-8 md:py-10">
       <div className="container">
         <StaggerGrid className="grid grid-cols-1 divide-y divide-white/25 text-center sm:grid-cols-3 sm:divide-x sm:divide-y-0">
           {stats.map((stat) => (

@@ -61,16 +61,15 @@ const AboutUsSection = () => {
               </span>
 
               <h2 className="mb-5 text-4xl leading-tight font-bold text-slate-900 lg:text-[46px] dark:text-white">
-                Driving <span className="text-orange-500">Growth</span>{" "}
-                Through
+                Driving <span className="text-orange-500">Growth</span> Through
                 <br />
                 Smart eCommerce
               </h2>
 
               <p className="mb-8 max-w-xl text-lg leading-8 text-slate-600 dark:text-gray-300">
-                We help brands grow across Amazon, Walmart, eBay, TikTok
-                Shop, and Shopify with marketplace management, listing
-                optimization, advertising, and data-driven strategies.
+                We help brands grow across Amazon, Walmart, eBay, TikTok Shop,
+                and Shopify with marketplace management, listing optimization,
+                advertising, and data-driven strategies.
               </p>
             </FadeIn>
 
@@ -84,7 +83,7 @@ const AboutUsSection = () => {
                     key={feature.title}
                     className="flex items-start gap-4"
                   >
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                    <div className="bg-primary/10 text-primary flex h-12 w-12 shrink-0 items-center justify-center rounded-xl">
                       <Icon size={22} />
                     </div>
 
@@ -107,7 +106,7 @@ const AboutUsSection = () => {
               <div className="flex flex-wrap items-center gap-6">
                 <a
                   href="#contact"
-                  className="inline-flex items-center gap-3 rounded-full bg-primary px-7 py-3.5 font-semibold text-white transition hover:bg-primary/90"
+                  className="bg-primary hover:bg-primary/90 inline-flex items-center gap-3 rounded-full px-7 py-3.5 font-semibold text-white transition"
                 >
                   Learn More
                   <ArrowRight size={18} />
