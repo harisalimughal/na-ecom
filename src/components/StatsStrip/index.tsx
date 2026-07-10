@@ -5,24 +5,19 @@ import { StaggerGrid, StaggerItem } from "../Common/Motion";
 
 const stats = [
   {
-    value: 50,
+    value: 150,
     suffix: "+",
-    label: "Projects Completed",
+    label: "Clients",
   },
   {
     value: 5,
     suffix: "+",
-    label: "Years of Expertise",
+    label: "Years of Experience",
   },
   {
-    value: 8,
-    suffix: "+",
-    label: "Countries Served",
-  },
-  {
-    value: 98,
-    suffix: "%",
-    label: "Client Satisfaction",
+    value: 1,
+    suffix: "",
+    label: "World Wide Served",
   },
 ];
 
@@ -98,7 +93,7 @@ const StatsStrip = () => {
       className="bg-primary py-8 md:py-10"
     >
       <div className="container">
-        <StaggerGrid className="grid grid-cols-1 divide-y divide-white/25 text-center sm:grid-cols-2 sm:divide-x sm:divide-y-0 lg:grid-cols-4">
+        <StaggerGrid className="grid grid-cols-1 divide-y divide-white/25 text-center sm:grid-cols-3 sm:divide-x sm:divide-y-0">
           {stats.map((stat) => (
             <StaggerItem key={stat.label} className="px-6 py-5 sm:py-4">
               <div className="mb-3 text-4xl leading-none font-extrabold text-white md:text-5xl">

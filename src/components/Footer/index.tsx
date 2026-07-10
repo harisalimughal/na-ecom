@@ -44,8 +44,8 @@ const Footer = () => {
 
         <div className="mb-12 h-px bg-slate-200/50 dark:bg-white/10"></div>
 
-        <div className="grid gap-10 lg:grid-cols-3">
-          <div>
+        <div className="grid gap-10 text-center lg:grid-cols-3 lg:justify-items-center">
+          <div className="w-full max-w-sm">
             <h3 className="mb-5 text-lg font-semibold text-slate-900 dark:text-white">
               Menu
             </h3>
@@ -54,7 +54,7 @@ const Footer = () => {
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="transition hover:text-white"
+                    className="transition hover:text-orange-500 dark:hover:text-orange-400"
                   >
                     {item.label}
                   </Link>
@@ -63,25 +63,28 @@ const Footer = () => {
             </ul>
           </div>
 
-          <div>
+          <div className="w-full max-w-sm">
             <h3 className="mb-5 text-lg font-semibold text-slate-900 dark:text-white">
               Service
             </h3>
             <ul className="space-y-3 text-sm text-slate-600 dark:text-[#CBD5E1]">
               {services.map((service) => (
-                <li key={service} className="transition hover:text-white">
+                <li
+                  key={service}
+                  className="transition hover:text-orange-500 dark:hover:text-orange-400"
+                >
                   {service}
                 </li>
               ))}
             </ul>
           </div>
 
-          <div>
+          <div className="w-full max-w-sm">
             <h3 className="mb-5 text-lg font-semibold text-slate-900 dark:text-white">
               Contact Info
             </h3>
-            <div className="space-y-4 text-sm text-slate-600 dark:text-[#CBD5E1]">
-              <div className="flex items-start gap-3">
+            <div className="space-y-1.5 text-sm text-slate-600 dark:text-[#CBD5E1]">
+              <div className="flex flex-col items-center gap-1">
                 <span className="mt-1 inline-flex h-8 w-8 items-center justify-center rounded-full bg-white/10 text-white">
                   <svg
                     width="16"
@@ -96,9 +99,9 @@ const Footer = () => {
                     />
                   </svg>
                 </span>
-                <p>75A, Commercial Market, Model Town, Multan, Pakistan</p>
+                <p className="text-center">75A, Commercial Market, Model Town, Multan, Pakistan</p>
               </div>
-              <div className="flex items-center gap-3">
+              <div className="flex flex-col items-center gap-1">
                 <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-white/10 text-white">
                   <svg
                     width="16"
@@ -120,13 +123,13 @@ const Footer = () => {
                   </svg>
                 </span>
                 <a
-                  href="mailto:primesellars@gmail.com"
-                  className="transition hover:text-white"
+                  href="mailto:info.nacommerce@gmail.com"
+                  className="transition hover:text-orange-500 dark:hover:text-orange-400"
                 >
-                  naecommerce@gmail.com
+                  info.nacommerce@gmail.com
                 </a>
               </div>
-              <div className="flex items-center gap-3">
+              <div className="flex flex-col items-center gap-1">
                 <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-white/10 text-white">
                   <svg
                     width="16"
@@ -141,12 +144,20 @@ const Footer = () => {
                     />
                   </svg>
                 </span>
-                <a
-                  href="tel:+923117019209"
-                  className="transition hover:text-white"
-                >
-                  +923117019209
-                </a>
+                <div className="space-y-0">
+                  <a
+                    href="tel:+15649009218"
+                    className="block transition hover:text-orange-500 dark:hover:text-orange-400"
+                  >
+                    +15649009218
+                  </a>
+                  <a
+                    href="tel:+923096491313"
+                    className="block transition hover:text-orange-500 dark:hover:text-orange-400"
+                  >
+                    +923096491313
+                  </a>
+                </div>
               </div>
             </div>
           </div>

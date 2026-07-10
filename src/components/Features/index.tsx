@@ -43,11 +43,14 @@ const services = [
     iconClassName: "h-14 w-auto",
   },
   {
-    title: "Shopify Store Management",
+    title: "Account Reinstatement",
     description:
-      "Shopify store care including storefront setup, product catalog management, and conversion-focused optimization.",
-    iconSrc: "/images/shopify.png",
-    iconAlt: "Shopify logo",
+      "Support to activate suspended accounts and restore marketplace access so your business can keep moving.",
+    icon: (
+      <svg width="28" height="28" viewBox="0 0 24 24" className="fill-current">
+        <path d="M12 2 3 6v6c0 5.25 3.56 10.15 9 12 5.44-1.85 9-6.75 9-12V6l-9-4Zm1 13.59V18h-2v-2.41l-2.3-2.3 1.41-1.41L12 13.17l2.89-2.89 1.41 1.41-2.3 2.3Z" />
+      </svg>
+    ),
   },
   {
     title: "Product Research & Hunting",
@@ -70,12 +73,12 @@ const services = [
     ),
   },
   {
-    title: "A+ Content & Listing Optimization",
+    title: "LLC Creation & Bank Account Setup",
     description:
-      "We refine storefront copy, visuals, and product detail pages to improve clicks, trust, and conversions.",
+      "End-to-end business setup support for LLC formation and bank account creation.",
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" className="fill-current">
-        <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v13A1.5 1.5 0 0 1 18.5 20h-13A1.5 1.5 0 0 1 4 18.5v-13Zm3 2v1.5h10V7.5H7Zm0 4v1.5h10V11.5H7Zm0 4v1.5h7V15.5H7Z" />
+        <path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v11A2.5 2.5 0 0 1 17.5 20h-11A2.5 2.5 0 0 1 4 17.5v-11ZM7 8h10V6H7v2Zm0 4h10v-2H7v2Zm0 4h6v-2H7v2Z" />
       </svg>
     ),
   },
@@ -97,16 +100,18 @@ const Features = () => {
               key={service.title}
               className="group dark:bg-gray-dark relative overflow-hidden rounded-2xl border border-gray-200 bg-white p-6 shadow-[0_12px_30px_rgba(0,0,0,0.06)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(249,115,22,0.16)] dark:border-gray-700"
             >
-              <div className="pointer-events-none absolute inset-0 animate-[shimmer_3.2s_ease-in-out_infinite] bg-[linear-gradient(120deg,transparent_0%,rgba(255,255,255,0.6)_45%,transparent_90%)] dark:bg-[linear-gradient(120deg,transparent_0%,rgba(255,255,255,0.14)_45%,transparent_90%)]" />
+              <div className="pointer-events-none absolute inset-0 animate-[shimmer_3.2s_ease-in-out_infinite] bg-[linear-gradient(120deg,transparent_0%,rgba(255,255,255,0.6)_45%,transparent_90%)] dark:hidden" />
               <div className="relative z-10">
-                <div className="mb-5 flex h-18 w-18 items-center justify-center rounded-2xl text-primary transition duration-300 group-hover:scale-110">
+                <div className="text-primary mb-5 flex h-18 w-18 items-center justify-center rounded-2xl transition duration-300 group-hover:scale-110">
                   {service.iconSrc ? (
                     <Image
                       src={service.iconSrc}
                       alt={service.iconAlt}
                       width={50}
                       height={50}
-                      className={service.iconClassName ?? "h-10 w-auto object-contain"}
+                      className={
+                        service.iconClassName ?? "h-10 w-auto object-contain"
+                      }
                     />
                   ) : (
                     service.icon

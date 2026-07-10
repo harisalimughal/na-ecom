@@ -47,8 +47,8 @@ const menuData: Menu[] = [
   },
   {
     id: 4,
-    title: "Process",
-    path: "#process",
+    title: "Stats",
+    path: "#stats",
     newTab: false,
   },
   {
@@ -59,7 +59,13 @@ const menuData: Menu[] = [
   },
   {
     id: 6,
-    title: "Pricing",
+    title: "Courses",
+    path: "#courses",
+    newTab: false,
+  },
+  {
+    id: 7,
+    title: "Packages",
     path: "#pricing",
     newTab: false,
   },

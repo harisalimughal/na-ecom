@@ -123,9 +123,10 @@ const AboutUsSection = () => {
                       Contact Us
                     </p>
 
-                    <p className="text-lg font-bold text-slate-900 dark:text-white">
-                      +92 311 7019209
-                    </p>
+                    <div className="text-lg font-bold text-slate-900 dark:text-white">
+                      <p>+15649009218</p>
+                      <p>+923096491313</p>
+                    </div>
                   </div>
                 </div>
               </div>

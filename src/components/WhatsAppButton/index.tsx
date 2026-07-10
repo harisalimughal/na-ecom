@@ -2,7 +2,7 @@ const WhatsAppButton = () => {
   return (
     <div className="fixed right-8 bottom-8 z-99">
       <a
-        href="https://wa.me/923058884771"
+        href="https://wa.me/923096491313"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
