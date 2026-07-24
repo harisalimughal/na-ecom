@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
-      <ScrollUp />
+      {/* <ScrollUp />
       <Hero />
       <AboutUsSection />
       <StatsStrip />
@@ -35,7 +35,7 @@ export default function Home() {
       <StatsGallery />
       <Pricing />
       <Courses />
-      <Contact />
+      <Contact /> */}
     </>
   );
 }

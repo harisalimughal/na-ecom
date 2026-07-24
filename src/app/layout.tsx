@@ -25,12 +25,12 @@ export default function RootLayout({
       <body className={`bg-[#FCFCFC] dark:bg-[#081121] ${inter.className}`}>
         <Providers>
           <div className="isolate">
-            <Header />
+            {/* <Header /> */}
             {children}
-            <Footer />
+            {/* <Footer /> */}
           </div>
           <ScrollToTop />
-          <WhatsAppButton />
+          {/* <WhatsAppButton /> */}
         </Providers>
       </body>
     </html>
